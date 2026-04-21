@@ -1,0 +1,83 @@
+[debug] [2026-04-21T12:30:36.913Z] ----------------------------------------------------------------------
+[debug] [2026-04-21T12:30:36.928Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\uziga\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init hosting
+[debug] [2026-04-21T12:30:36.929Z] CLI Version:   15.14.0
+[debug] [2026-04-21T12:30:36.929Z] Platform:      win32
+[debug] [2026-04-21T12:30:36.929Z] Node Version:  v24.12.0
+[debug] [2026-04-21T12:30:36.930Z] Time:          Tue Apr 21 2026 19:30:36 GMT+0700 (Waktu Indonesia Barat)
+[debug] [2026-04-21T12:30:36.930Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-04-21T12:30:36.934Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\uziga\OneDrive\Desktop\mini omegle
+
+[debug] [2026-04-21T12:30:44.058Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2026-04-21T12:30:44.059Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-04-21T12:31:30.984Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-04-21T12:31:31.036Z] > authorizing via signed-in user (uzigame297@gmail.com)
+[debug] [2026-04-21T12:31:31.047Z] Checked if tokens are valid: false, expires at: 1775878772243
+[debug] [2026-04-21T12:31:31.048Z] Checked if tokens are valid: false, expires at: 1775878772243
+[debug] [2026-04-21T12:31:31.048Z] > refreshing access token with scopes: []
+[debug] [2026-04-21T12:31:31.063Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-04-21T12:31:31.063Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-04-21T12:31:31.376Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-04-21T12:31:31.377Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-04-21T12:31:31.392Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/availableProjects pageSize=100
+[debug] [2026-04-21T12:31:32.553Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/availableProjects 200
+[debug] [2026-04-21T12:31:32.553Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/availableProjects [omitted]
+[debug] [2026-04-21T12:32:30.197Z] Checked if tokens are valid: true, expires at: 1776778290377
+[debug] [2026-04-21T12:32:30.202Z] Checked if tokens are valid: true, expires at: 1776778290377
+[debug] [2026-04-21T12:32:30.203Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1beta1/projects/project-5fabf1cf-94fe-4c2f-8bf:addFirebase [none]
+[debug] [2026-04-21T12:32:32.275Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1beta1/projects/project-5fabf1cf-94fe-4c2f-8bf:addFirebase 200
+[debug] [2026-04-21T12:32:32.276Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1beta1/projects/project-5fabf1cf-94fe-4c2f-8bf:addFirebase {"name":"operations/workflows/OTk3OGI4NTItNjg0ZS00NDk3LWI1M2ItNzFjY2Y3YjNjMWYz"}
+[debug] [2026-04-21T12:32:32.278Z] Checked if tokens are valid: true, expires at: 1776778290377
+[debug] [2026-04-21T12:32:32.278Z] Checked if tokens are valid: true, expires at: 1776778290377
+[debug] [2026-04-21T12:32:32.279Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/OTk3OGI4NTItNjg0ZS00NDk3LWI1M2ItNzFjY2Y3YjNjMWYz [none]
+[debug] [2026-04-21T12:32:35.045Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/OTk3OGI4NTItNjg0ZS00NDk3LWI1M2ItNzFjY2Y3YjNjMWYz 200
+[debug] [2026-04-21T12:32:35.046Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/OTk3OGI4NTItNjg0ZS00NDk3LWI1M2ItNzFjY2Y3YjNjMWYz {"name":"operations/workflows/OTk3OGI4NTItNjg0ZS00NDk3LWI1M2ItNzFjY2Y3YjNjMWYz"}
+[debug] [2026-04-21T12:32:35.555Z] [Add Firebase Poller] Retrying task index 0
+[debug] [2026-04-21T12:32:35.557Z] Checked if tokens are valid: true, expires at: 1776778290377
+[debug] [2026-04-21T12:32:35.557Z] Checked if tokens are valid: true, expires at: 1776778290377
+[debug] [2026-04-21T12:32:35.557Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/OTk3OGI4NTItNjg0ZS00NDk3LWI1M2ItNzFjY2Y3YjNjMWYz [none]
+[debug] [2026-04-21T12:32:36.037Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/OTk3OGI4NTItNjg0ZS00NDk3LWI1M2ItNzFjY2Y3YjNjMWYz 200
+[debug] [2026-04-21T12:32:36.037Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/OTk3OGI4NTItNjg0ZS00NDk3LWI1M2ItNzFjY2Y3YjNjMWYz {"name":"operations/workflows/OTk3OGI4NTItNjg0ZS00NDk3LWI1M2ItNzFjY2Y3YjNjMWYz"}
+[debug] [2026-04-21T12:32:37.051Z] [Add Firebase Poller] Retrying task index 0
+[debug] [2026-04-21T12:32:37.052Z] Checked if tokens are valid: true, expires at: 1776778290377
+[debug] [2026-04-21T12:32:37.052Z] Checked if tokens are valid: true, expires at: 1776778290377
+[debug] [2026-04-21T12:32:37.053Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/operations/workflows/OTk3OGI4NTItNjg0ZS00NDk3LWI1M2ItNzFjY2Y3YjNjMWYz [none]
+[debug] [2026-04-21T12:32:37.743Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/operations/workflows/OTk3OGI4NTItNjg0ZS00NDk3LWI1M2ItNzFjY2Y3YjNjMWYz 200
+[debug] [2026-04-21T12:32:37.743Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/operations/workflows/OTk3OGI4NTItNjg0ZS00NDk3LWI1M2ItNzFjY2Y3YjNjMWYz {"name":"operations/workflows/OTk3OGI4NTItNjg0ZS00NDk3LWI1M2ItNzFjY2Y3YjNjMWYz","done":true,"response":{"@type":"type.googleapis.com/google.firebase.service.v1beta1.FirebaseProject","projectId":"project-5fabf1cf-94fe-4c2f-8bf","projectNumber":"122796238251","displayName":"My First Project","name":"projects/project-5fabf1cf-94fe-4c2f-8bf","resources":{"hostingSite":"project-5fabf1cf-94fe-4c2f-8bf"}}}
+[info] 
+[info] === Your Firebase project is ready! ===
+[info] 
+[info] Project information:
+[info]    - Project ID: project-5fabf1cf-94fe-4c2f-8bf
+[info]    - Project Name: My First Project
+[info] 
+[info] Firebase console is available at
+[info] https://console.firebase.google.com/project/project-5fabf1cf-94fe-4c2f-8bf/overview
+[info] 
+=== Hosting Setup
+[debug] [2026-04-21T12:32:37.854Z] Checked if tokens are valid: true, expires at: 1776778290377
+[debug] [2026-04-21T12:32:37.855Z] Checked if tokens are valid: true, expires at: 1776778290377
+[debug] [2026-04-21T12:32:37.855Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/project-5fabf1cf-94fe-4c2f-8bf [none]
+[debug] [2026-04-21T12:32:38.262Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/project-5fabf1cf-94fe-4c2f-8bf 200
+[debug] [2026-04-21T12:32:38.262Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/project-5fabf1cf-94fe-4c2f-8bf {"projectId":"project-5fabf1cf-94fe-4c2f-8bf","projectNumber":"122796238251","displayName":"My First Project","name":"projects/project-5fabf1cf-94fe-4c2f-8bf","resources":{"hostingSite":"project-5fabf1cf-94fe-4c2f-8bf"},"state":"ACTIVE","etag":"1_68414252-e841-4f60-bd88-90bf5d8f3280"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 

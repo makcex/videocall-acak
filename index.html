@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+
+</head>
+<body>
+    <div id="status">Click Start</div>
+
+<video id="remoteVideo" autoplay playsinline></video>
+
+<video id="localVideo" autoplay playsinline muted></video>
+
+<div class="controls">
+  <button id="startBtn">START</button>
+  <button id="nextBtn">NEXT</button>
+  <button id="stopBtn">STOP</button>
+</div>
+
+<script src="firebase.js"></script>
+</body>
+</html>
